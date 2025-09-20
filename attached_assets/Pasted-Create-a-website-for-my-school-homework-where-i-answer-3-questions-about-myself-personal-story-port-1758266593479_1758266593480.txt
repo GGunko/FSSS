@@ -1,0 +1,13 @@
+Create a website for my school homework where i answer 3 questions about myself. personal story/portfolio style layout. NES Design. These are the 3 questions and answers:
+
+Why did you take Computer Science as your course in college?
+
+I chose Computer Science as my course because I want to learn how to code and pursue something I truly enjoy. Coding excites me since it feels like a job I would never get tired of, as it combines creativity and problem-solving. At the same time, the demand for computer-related careers continues to grow, making this course both practical and rewarding for the future. Beyond career opportunities, Computer Science also supports my passion for game development, giving me the skills and foundation to turn my hobby into something more meaningful while preparing me for a stable and fulfilling career.
+
+What is your “Dream Job”?
+
+My dream job is to become a game developer. Ever since I was a kid, I’ve been deeply influenced by video games. It all started when I was gifted a Family Computer as my first console, where I spent countless hours playing Super Mario Bros. and Contra. Later on, when I got my first personal computer, I discovered even more games that fueled my passion. The thought of creating games that people could enjoy, remember, and talk about for years has always inspired me. More than anything, I want to bring joy to others through the experiences I create in my own video games.
+
+How do you see yourself ten years from now?
+
+I am still uncertain about the exact path I will take, but if I were to picture myself ten years from now, I see myself pursuing a career in software engineering with a stable and fulfilling income. Software engineering appeals to me because it offers both security and opportunities for growth, while also allowing me to apply the skills I am currently developing in my course. At the same time, I hope to continue nurturing my passion for game development as a hobby, creating projects that bring joy and entertainment to others. In this way, I imagine a future where I balance professional success with personal fulfillment, combining practicality with creativity.
